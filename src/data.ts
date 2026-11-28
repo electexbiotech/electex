@@ -7,8 +7,8 @@ export type Service = { number: string; title: string; description: string; item
 export const services: Service[] = [
   {
     number: '01', title: 'Electronics, Equipment & Network Services',
-    description: 'Repair, diagnostics and technical support for electronic products, office equipment, printers, copiers, audio gear, networks and connected systems.',
-    items: ['Micro-soldering, HDMI ports and chip-level components', 'PCB, connector and control-board diagnostics', 'Printers, copiers and office electronics', 'Vintage audio and electronic instruments', 'Home networking, smart home, cameras and NVRs'], icon: CircuitBoard, accent: 'mint'
+    description: 'Repair, diagnostics and technical support for electronic products, small appliances, office equipment, printers, copiers, audio gear, networks and connected systems.',
+    items: ['Micro-soldering, HDMI ports and chip-level components', 'PCB, connector and control-board diagnostics', 'Small-appliance electronic faults and controls', 'Printers, copiers and office electronics', 'Audio equipment, networks and connected systems'], icon: CircuitBoard, accent: 'mint'
   },
   {
     number: '02', title: 'Custom Electronics & Non-Standard Automation',
@@ -18,7 +18,7 @@ export const services: Service[] = [
 ]
 
 export const faqs: string[][] = [
-  ['What kinds of electronic equipment do you service?', 'We review a broad range of electronic products and office equipment, including control boards, printers, copiers, audio equipment, digital instruments, power supplies and connected systems. Share the make, model and symptoms so we can assess whether the work is a fit.'],
+  ['What kinds of electronic equipment do you service?', 'We review a broad range of electronic products, small appliances and office equipment, including control boards, printers, copiers, audio equipment, digital instruments, power supplies and connected systems. Share the make, model and symptoms so we can assess whether the work is a fit.'],
   ['Do you offer micro-soldering or HDMI port repair?', 'Micro-soldering and board-level work can include HDMI ports, connectors, solder joints and chip-level components where practical. Each device is assessed individually.'],
   ['Do you work on networks and smart home systems?', 'Yes. Help can include home networking, Home Assistant, Z-Wave, Zigbee, cameras, NVR configuration and other connected systems. Local-first and cloud-independent approaches can be considered where applicable.'],
   ['Do you work on PLCs and automation systems?', 'PLC troubleshooting, control-system fault investigation, HMI troubleshooting and custom automation solutions can be considered as part of a project assessment.'],
