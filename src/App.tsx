@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { ArrowRight, Check, ChevronDown, CircleCheck, ClipboardList, Handshake, Lightbulb, Mail, Menu, MessageSquare, MoveUpRight, Package, ScanLine, SearchCheck, ShieldCheck, Sparkles, X, Zap } from 'lucide-react'
 import { CONTACT_EMAIL, faqs, services } from './data'
 
-const navItems = [['Home', 'top'], ['Services', 'services'], ['Pricing Promise', 'pricing'], ['About', 'about'], ['FAQ', 'faq'], ['Contact', 'contact']]
+const navItems = [['Home', 'top'], ['Services', 'services'], ['Service Commitment', 'pricing'], ['About', 'about'], ['FAQ', 'faq'], ['Contact', 'contact']]
 
 function Logo({ light = false }: { light?: boolean }) {
   return <a className={`logo ${light ? 'logo-light' : ''}`} href="#top" aria-label="ELECTEX home"><span className="logo-mark"><i /><i /><i /><b /></span><span><strong><em>elec</em>tex</strong><small>TECHNICAL SOLUTIONS</small></span></a>

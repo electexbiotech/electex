@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import { AudioLines, CircuitBoard, Cpu, Home, Laptop } from 'lucide-react'
+import { AudioLines, CircuitBoard, Cpu, Home } from 'lucide-react'
 
 export const CONTACT_EMAIL = 'electex.contact@gmail.com'
 export type Service = { number: string; title: string; description: string; items: string[]; icon: LucideIcon; accent: 'mint' | 'blue' }
@@ -8,8 +8,7 @@ export const services: Service[] = [
   { number: '01', title: 'Electronics Repair & Diagnostics', description: 'Component-level troubleshooting, repair and assessment for electronic equipment, circuit boards and control systems.', items: ['PCB and component-level diagnostics', 'Electronic control boards', 'Power supplies and chargers', 'Electronic test equipment', 'Refurbishment and functional testing'], icon: CircuitBoard, accent: 'mint' },
   { number: '02', title: 'Vintage Audio & Electronic Musical Instruments', description: 'Specialized electronic troubleshooting for vintage audio, classic instruments and suitable modern music electronics.', items: ['Vintage stereo amplifiers and receivers', 'Classic audio equipment', 'Synthesizers and electronic keyboards', 'Digital pianos and MIDI equipment', 'Guitar amplifiers and effects pedals'], icon: AudioLines, accent: 'blue' },
   { number: '03', title: 'Smart Home, Security & Networking', description: 'Practical solutions for connected homes, smart devices, video systems and home networking.', items: ['Home Assistant setup and troubleshooting', 'Z-Wave and Zigbee integration', 'Smart sensors and automation', 'IP cameras, PoE and NVR configuration', 'Home networking and remote access'], icon: Home, accent: 'mint' },
-  { number: '04', title: 'Automation & Custom Electronics', description: 'Custom electronic controls, equipment improvements and practical technical solutions.', items: ['Sensor and low-voltage control integration', 'Microcontroller-based systems', 'PCB prototyping', 'Equipment monitoring and upgrades', 'Custom fixtures and 3D-printed components'], icon: Cpu, accent: 'blue' },
-  { number: '05', title: 'Software & Technical Solutions', description: 'Practical software tools and digital solutions for equipment, maintenance and technical workflows.', items: ['Equipment asset tracking', 'Preventive maintenance software', 'Monitoring dashboards', 'Technical workflow automation', 'Custom software utilities'], icon: Laptop, accent: 'mint' },
+  { number: '04', title: 'Automation, PLC & Custom Electronics', description: 'PLC-based controls, custom electronic improvements and practical technical solutions.', items: ['PLC-based control systems', 'Sensor and low-voltage control integration', 'Microcontroller-based systems', 'PCB prototyping and equipment monitoring', 'Custom fixtures and 3D-printed components'], icon: Cpu, accent: 'blue' },
 ]
 
 export const faqs: string[][] = [
