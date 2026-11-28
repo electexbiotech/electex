@@ -4,23 +4,28 @@ import { CircuitBoard, Cpu, Package } from 'lucide-react'
 export const CONTACT_EMAIL = 'electex.contact@gmail.com'
 export type Service = { number: string; title: string; description: string; items: string[]; icon: LucideIcon; accent: 'mint' | 'blue' }
 
-export const services: Service[] = [
+export const coreServices: Service[] = [
   {
-    number: '01', title: 'Electronics, Equipment & Network Services',
-    description: 'Repair, diagnostics and technical support for electronic products, small appliances, office equipment, printers, copiers, audio gear, networks and connected systems.',
-    items: ['Micro-soldering, HDMI ports and chip-level components', 'PCB, connector and control-board diagnostics', 'Small-appliance electronic faults and controls', 'Printers, copiers and office electronics', 'Audio equipment, networks and connected systems'], icon: CircuitBoard, accent: 'mint'
+    number: '01', title: 'Electronics Repair & Technical Services',
+    description: 'Practical repair and diagnostics for electronics, appliances, office equipment, audio systems and connected technology.',
+    items: ['PCB, control board and component-level troubleshooting', 'Micro-soldering, connectors and HDMI port repair', 'Small-appliance electronics, printers and office equipment', 'Vintage audio equipment and electronic musical instruments', 'Home Assistant, smart home and IoT troubleshooting', 'Networking, IP cameras and connected systems'], icon: CircuitBoard, accent: 'mint'
   },
   {
-    number: '02', title: 'Custom Electronics & Non-Standard Automation',
-    description: 'Technical troubleshooting, PLC diagnostics, industrial or residential automation improvements, and custom electronic solutions.',
+    number: '02', title: 'Automation, PLC & Custom Electronics',
+    description: 'Technical troubleshooting, PLC diagnostics, automation improvements and custom electronic solutions, subject to project assessment.',
     items: ['PLC troubleshooting and control-system diagnostics', 'PLC I/O and HMI fault investigation', 'Sensors and low-voltage control integration', 'Microcontroller systems and PCB prototyping', 'Custom electronics and equipment improvements'], icon: Cpu, accent: 'blue'
   },
+]
+
+export const onsiteServices: Service[] = [
   {
     number: '03', title: 'Furniture Assembly & Equipment Setup',
-    description: 'Practical assembly and setup support for household, office and home-workspace projects, with scope confirmed before booking.',
-    items: ['Flat-pack furniture assembly', 'Desks, shelving, cabinets and selected furniture', 'Home-office equipment and workstation setup', 'Basic placement and configuration support', 'Project-based estimates and clear approvals'], icon: Package, accent: 'mint'
+    description: 'Practical assembly and setup support for household, office and home-workspace projects, with scope and pricing confirmed before booking.',
+    items: ['IKEA and other flat-pack furniture assembly', 'Desks, shelves, cabinets and selected furniture', 'Home-office equipment and workstation setup', 'Basic equipment placement and configuration'], icon: Package, accent: 'mint'
   },
 ]
+
+export const services: Service[] = [...coreServices, ...onsiteServices]
 
 export const faqs: string[][] = [
   ['What kinds of electronic equipment do you service?', 'We review a broad range of electronic products, small appliances and office equipment, including control boards, printers, copiers, audio equipment, digital instruments, power supplies and connected systems. Share the make, model and symptoms so we can assess whether the work is a fit.'],

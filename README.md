@@ -1,6 +1,6 @@
 # ELECTEX website
 
-Responsive marketing site for ELECTEX, an electronics, automation and technical solutions business based in Halifax, Nova Scotia. The homepage uses a bright Clean Tech visual system with three service areas: electronics/equipment/network services, custom electronics/non-standard automation, and furniture assembly/equipment setup.
+Responsive marketing site for ELECTEX, an electronics, automation and technical solutions business based in Halifax, Nova Scotia. The homepage uses a bright Clean Tech visual system with two core technical service areas plus a separate on-site service: electronics repair/technical services, automation/PLC/custom electronics, and furniture assembly/equipment setup.
 
 ## Stack
 
@@ -58,4 +58,4 @@ The homepage communicates a results-based policy for eligible repair and consult
 
 The current customer-facing language uses the more precise terms “Results-Driven Service,” “Practical Solutions,” and “Transparent Communication.” The homepage stays concise and links to `/service-terms.html` for the detailed policy.
 
-The three service areas are Electronics, Equipment & Network Services; Custom Electronics & Non-Standard Automation; and Furniture Assembly & Equipment Setup. The first includes micro-soldering, HDMI/connector work, printer/copier diagnostics, audio electronics, networks and connected systems. The second includes PLC/HMI troubleshooting, control systems, custom electronics, microcontrollers and PCB prototyping, subject to project assessment. The third covers practical household and office assembly/setup work quoted by project.
+The two core technical service areas are Electronics Repair & Technical Services and Automation, PLC & Custom Electronics. They cover micro-soldering, HDMI/connector work, small appliances, printers/copiers, vintage audio, electronic instruments, networks, smart-home systems, PLC/HMI troubleshooting, control systems, custom electronics, microcontrollers and PCB prototyping, subject to project assessment. Furniture Assembly & Equipment Setup is presented separately as an additional on-site service and is quoted by project.
