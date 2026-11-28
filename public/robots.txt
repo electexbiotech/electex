@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add the confirmed production sitemap URL after a domain is selected.
