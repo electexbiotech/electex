@@ -11,7 +11,7 @@ function Logo({ light = false }: { light?: boolean }) {
 export function App() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [openFaq, setOpenFaq] = useState<number | null>(0)
-  const [form, setForm] = useState({ name: '', email: '', category: 'Electronics, Equipment & Network Services', phone: '', brand: '', model: '', productLink: '', contactMethod: 'Email', details: '' })
+  const [form, setForm] = useState({ name: '', email: '', category: services[0]?.title ?? '', phone: '', brand: '', model: '', productLink: '', contactMethod: 'Email', details: '' })
   const update = (key: keyof typeof form, value: string) => setForm(current => ({ ...current, [key]: value }))
   const sendEmail = (event: FormEvent) => {
     event.preventDefault()
