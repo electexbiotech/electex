@@ -8,3 +8,4 @@
  .services-grid{grid-template-columns:repeat(4,1fr)}.service-card>p{font-size:14px;line-height:1.7}.service-card ul{font-size:12px}
 @media(max-width:1080px){.services-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.services-grid{grid-template-columns:1fr}}
+ .services-grid{grid-template-columns:repeat(2,1fr)}
