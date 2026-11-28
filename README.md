@@ -1,6 +1,6 @@
 # ELECTEX website
 
-Responsive marketing site for ELECTEX, an electronics, automation and technical solutions business serving Halifax Regional Municipality, Nova Scotia.
+Responsive marketing site for ELECTEX, an electronics, automation and technical solutions business serving Halifax Regional Municipality, Nova Scotia. The homepage uses a bright Clean Tech visual system, four core technical services, a results-based pricing promise, and secondary on-site assembly/setup services.
 
 ## Stack
 
@@ -28,6 +28,7 @@ npm run preview
 
 - `src/App.tsx` — page composition and interaction behavior
 - `src/data.ts` — services, FAQ content and central contact email
+- `src/ServiceTerms.tsx` and `service-terms.html` — detailed, customer-facing service terms
 - `src/styles.css` — responsive visual system and layout
 - `public/favicon.svg` — original symbol favicon
 - `public/robots.txt` and `public/sitemap.xml` — SEO basics
@@ -50,3 +51,9 @@ The request-service form intentionally does not pretend to submit to a backend. 
 - Any future secure form submission provider or photo-upload storage
 - Final service scope, pricing language and regulated-work boundaries
 - Production deployment and custom-domain activation
+
+## Service policy
+
+The homepage communicates a results-based policy for eligible repair and consultation work: chargeable outcomes are successful repairs or confirmed fault diagnoses, consultation fees apply when an agreed practical solution and deliverable are provided, and pricing is explained before work begins. Parts, materials, third-party expenses, travel, extensive testing and separately commissioned reports require advance agreement. Furniture assembly, software, custom development and installation-related work are separately scoped.
+
+The current customer-facing language uses the more precise terms “Results-Driven Service,” “Practical Solutions,” and “Transparent Communication.” The homepage stays concise and links to `/service-terms.html` for the detailed policy.
