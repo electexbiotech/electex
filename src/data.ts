@@ -1,22 +1,24 @@
 import type { LucideIcon } from 'lucide-react'
-import { AudioLines, Blocks, Camera, CircuitBoard, Home, Laptop, Settings2, Wrench } from 'lucide-react'
+import { AudioLines, CircuitBoard, Cpu, Home, Laptop } from 'lucide-react'
+
 export const CONTACT_EMAIL = 'electex.contact@gmail.com'
-export type Service = { number:string; title:string; description:string; items:string[]; icon:LucideIcon; accent:string }
-export const services:Service[] = [
- {number:'01',title:'Electronics repair & diagnostics',description:'Structured troubleshooting for electronic equipment, boards and power-related faults.',items:['PCB and component-level diagnostics','Control boards, power supplies and chargers','Electronic test equipment assessment'],icon:CircuitBoard,accent:'mint'},
- {number:'02',title:'Musical instruments & audio',description:'Electronic troubleshooting for instruments and audio gear that should keep making music.',items:['Digital pianos, keyboards and synthesizers','MIDI controllers, amplifiers and pedals','Electronic controls and power problems'],icon:AudioLines,accent:'blue'},
- {number:'03',title:'Smart home & IoT solutions',description:'Practical, local-first help connecting devices, automations and dashboards.',items:['Home Assistant, Z-Wave and Zigbee','Smart sensors, lighting and monitoring','Integration and cloud-independent setups'],icon:Home,accent:'mint'},
- {number:'04',title:'Automation & equipment upgrades',description:'Technical control and integration improvements for equipment and low-voltage systems.',items:['Sensors, monitoring and control logic','Device integration and practical upgrades','Equipment improvement planning'],icon:Settings2,accent:'blue'},
- {number:'05',title:'CCTV & networking solutions',description:'Configuration and troubleshooting for connected security and home network systems.',items:['IP and PoE cameras, NVR configuration','Local video storage and remote access','Network troubleshooting and optimization'],icon:Camera,accent:'mint'},
- {number:'06',title:'Custom electronics & prototyping',description:'Feasibility-led project work for ideas that need a working technical proof of concept.',items:['Microcontroller and sensor systems','PCB prototypes and enclosures','3D-printed fixtures and components'],icon:Blocks,accent:'blue'},
- {number:'07',title:'Equipment refurbishment',description:'Assessment, functional testing and careful restoration of suitable electronics.',items:['Fault diagnosis and component replacement','Functional testing and assessment','Refurbishment of suitable equipment'],icon:Wrench,accent:'mint'},
- {number:'08',title:'Software & digital solutions',description:'Lightweight tools that make technical work, equipment and information easier to manage.',items:['Asset tracking and maintenance tools','Data monitoring and dashboards','Workflow software and utilities'],icon:Laptop,accent:'blue'}]
-export const faqs:string[][] = [
- ['What kinds of electronic equipment do you service?','We review a broad range of electronic equipment, including control boards, audio equipment, digital instruments, power supplies and connected systems. Share the make, model and symptoms so we can assess whether the work is a fit.'],
- ['Do you repair electronic circuit boards?','Component-level troubleshooting and board repair are part of the service scope where practical. The condition, construction and availability of parts affect feasibility.'],
- ['Can you diagnose equipment that will not power on?','Yes. Power-related faults are a common starting point for an assessment. Please include what happened, any visible signs and whether the unit has been tested with a known-good power source.'],
- ['Do you work on digital pianos and electronic musical instruments?','Yes, electronic troubleshooting for digital pianos, keyboards, synthesizers, MIDI controllers, amplifiers and pedals can be considered. Acoustic restoration is outside this scope.'],
- ['Can you help with Home Assistant and smart home systems?','Yes. Help can include setup, integration, dashboards and troubleshooting for Home Assistant, Z-Wave, Zigbee and other local-first smart home components.'],
- ['Do you offer on-site technical services?','Availability and scope for on-site work are confirmed during the inquiry process. Some diagnostics or configuration work may be better suited to a workshop or remote session.'],
- ['How can I request a repair?','Email electex.contact@gmail.com with the equipment details, symptoms, your location in HRM and the best way to reach you. The request form can also prepare an email for you.'],
- ['Do you provide an estimate before beginning work?','We discuss findings, proposed work and available options before proceeding. The level of certainty depends on the equipment and the information available at the assessment stage.']]
+export type Service = { number: string; title: string; description: string; items: string[]; icon: LucideIcon; accent: 'mint' | 'blue' }
+
+export const services: Service[] = [
+  { number: '01', title: 'Electronics Repair & Diagnostics', description: 'Component-level troubleshooting, repair and assessment for electronic equipment, circuit boards and control systems.', items: ['PCB and component-level diagnostics', 'Electronic control boards', 'Power supplies and chargers', 'Electronic test equipment', 'Refurbishment and functional testing'], icon: CircuitBoard, accent: 'mint' },
+  { number: '02', title: 'Vintage Audio & Electronic Musical Instruments', description: 'Specialized electronic troubleshooting for vintage audio, classic instruments and suitable modern music electronics.', items: ['Vintage stereo amplifiers and receivers', 'Classic audio equipment', 'Synthesizers and electronic keyboards', 'Digital pianos and MIDI equipment', 'Guitar amplifiers and effects pedals'], icon: AudioLines, accent: 'blue' },
+  { number: '03', title: 'Smart Home, Security & Networking', description: 'Practical solutions for connected homes, smart devices, video systems and home networking.', items: ['Home Assistant setup and troubleshooting', 'Z-Wave and Zigbee integration', 'Smart sensors and automation', 'IP cameras, PoE and NVR configuration', 'Home networking and remote access'], icon: Home, accent: 'mint' },
+  { number: '04', title: 'Automation & Custom Electronics', description: 'Custom electronic controls, equipment improvements and practical technical solutions.', items: ['Sensor and low-voltage control integration', 'Microcontroller-based systems', 'PCB prototyping', 'Equipment monitoring and upgrades', 'Custom fixtures and 3D-printed components'], icon: Cpu, accent: 'blue' },
+  { number: '05', title: 'Software & Technical Solutions', description: 'Practical software tools and digital solutions for equipment, maintenance and technical workflows.', items: ['Equipment asset tracking', 'Preventive maintenance software', 'Monitoring dashboards', 'Technical workflow automation', 'Custom software utilities'], icon: Laptop, accent: 'mint' },
+]
+
+export const faqs: string[][] = [
+  ['What kinds of electronic equipment do you service?', 'We review a broad range of electronic equipment, including control boards, audio equipment, digital instruments, power supplies and connected systems. Share the make, model and symptoms so we can assess whether the work is a fit.'],
+  ['Do you repair electronic circuit boards?', 'Component-level troubleshooting and board repair are considered where practical. The condition, construction and availability of parts affect feasibility.'],
+  ['Do you work on vintage audio equipment?', 'Vintage audio and classic electronic instruments are a distinctive area of interest. Each inquiry is assessed individually; we do not imply expertise in every vintage product, tube amplifier or high-voltage device.'],
+  ['Can you help with Home Assistant and smart home systems?', 'Yes. Help can include setup, integration, dashboards and troubleshooting for Home Assistant, Z-Wave, Zigbee and other local-first smart home components.'],
+  ['Do you offer furniture assembly?', 'Yes. Furniture assembly and non-regulated equipment setup are available as additional on-site services. Quotes are confirmed based on the project details before booking.'],
+  ['Do you offer on-site technical services?', 'Availability and scope for on-site work are confirmed during the inquiry process. Some diagnostics or configuration work may be better suited to a workshop or remote session.'],
+  ['How can I request a repair or quote?', 'Email electex.contact@gmail.com with the equipment or furniture details, symptoms or requirements, your location in HRM and the best way to reach you. The request form can also prepare an email for you.'],
+  ['Are parts, travel or extensive testing included?', 'Not automatically. Replacement parts, materials, third-party expenses, travel charges and extensive testing are discussed and approved before work begins when they apply.'],
+]
