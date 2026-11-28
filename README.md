@@ -1,6 +1,6 @@
 # ELECTEX website
 
-Responsive marketing site for ELECTEX, an electronics, automation and technical solutions business serving Halifax Regional Municipality, Nova Scotia. The homepage uses a bright Clean Tech visual system, five consolidated technical services, a results-based pricing promise, and secondary on-site assembly/setup services.
+Responsive marketing site for ELECTEX, an electronics, automation and technical solutions business serving Halifax Regional Municipality, Nova Scotia. The homepage uses a bright Clean Tech visual system, four core technical services, a results-based pricing promise, and secondary on-site assembly/setup services.
 
 ## Stack
 
