@@ -29,6 +29,7 @@ npm run preview
 - `src/App.tsx` — page composition and interaction behavior
 - `src/data.ts` — services, FAQ content and central contact email
 - `src/ServiceTerms.tsx` and `service-terms.html` — detailed, customer-facing service terms
+- `src/PrivacyPolicy.tsx` and `privacy-policy.html` — privacy information for the mailto-based inquiry flow
 - `src/styles.css` — responsive visual system and layout
 - `public/favicon.svg` — original symbol favicon
 - `public/robots.txt` and `public/sitemap.xml` — SEO basics
@@ -42,12 +43,11 @@ The sitemap currently uses a provisional Vercel URL and should be updated after 
 
 ## Contact experience
 
-The request-service form intentionally does not pretend to submit to a backend. It opens the visitor’s email application with a prefilled message addressed to `electex.contact@gmail.com`. No form data is stored by this website.
+The request-service form intentionally does not submit to a backend. It prepares a message in the visitor’s email application addressed to `electex.contact@gmail.com`; the visitor reviews and sends it. The form asks visitors to avoid passwords, payment details and other sensitive information. See `/privacy-policy.html` for the current information-handling description.
 
 ## Owner approval still required
 
 - Final production domain and canonical URL
-- Whether to add a privacy-policy page
 - Any future secure form submission provider or photo-upload storage
 - Final service scope, pricing language and regulated-work boundaries
 - Production deployment and custom-domain activation
